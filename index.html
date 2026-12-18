@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- 1. Essential Meta Tags First -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Termly AutoBlocker MUST run first -->
+    <script
+      type="text/javascript"
+      src="https://app.termly.io/resource-blocker/4562684d-cef8-4691-afdc-edf40e2d1968?autoBlock=on"
+    ></script>
+
+    <!-- Google Analytics -->
+    <script src="analytics.js?v=1.1"></script>
+
+    <!-- Favicon & Mobile Icons -->
+    <link rel="icon" type="image/x-icon" href="Images/favicon_io/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="Images/favicon_io/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="Images/favicon_io/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="Images/favicon_io/favicon-16x16.png"
+    />
+    <link rel="manifest" href="Images/favicon_io/site.webmanifest" />
+
+    <!-- Page title -->
+    <title>The Phoenix Project</title>
+
+    <!-- Open Graph / Social Media Preview Tags -->
+    <meta property="og:title" content="The Phoenix Project" />
+    <meta
+      property="og:description"
+      content="Documenting the journey & Pioneering Solutions."
+    />
+    <meta
+      property="og:image"
+      content="https://thephoenixproject4k.com/Images/RoundPhoenix_SolidBackground.jpg"
+    />
+    <meta property="og:url" content="https://thephoenixproject4k.com/" />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter / Discord Card Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Phoenix Project" />
+    <meta
+      name="twitter:description"
+      content="Documenting the journey & Pioneering Solutions."
+    />
+    <meta
+      name="twitter:image"
+      content="https://thephoenixproject4k.com/Images/RoundPhoenix_SolidBackground.jpg"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styleSheets/style.css?v=1.5" />
+  </head>
+  <body>
+    <header class="hero">
+      <!-- Ko-fi button -->
+      <div class="header-kofi-button">
+        <script
+          type="text/javascript"
+          src="https://storage.ko-fi.com/cdn/widget/Widget_2.js"
+        ></script>
+      </div>
+
+      <div class="hero-overlay">
+        <div class="text-group">
+          <h1>The Phoenix Project</h1>
+          <p class="subtitle">Documenting the Journey & Pioneering Solutions</p>
+          <p class="mission-inline">
+            "Healing is a process, not a destination"
+          </p>
+          <div class="tech-tag">
+            Creating a safe space for survivors to share their stories, find
+            honest treatment insights, and champion purposeful health
+            innovations.
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="expansion-container">
+      <h2 class="expansion-title">Explore The Phoenix Project</h2>
+
+      <div class="media-grid">
+        <!-- Single-Card Carousel (Far Left Slot) -->
+        <div class="media-card carousel-card-wrapper">
+          <button
+            class="carousel-btn prev-btn"
+            id="prevBtn"
+            aria-label="Previous Video"
+          >
+            &#10094;
+          </button>
+
+          <!-- DYNAMICALLY POPULATED BY CAROUSEL.JS -->
+          <div
+            class="video-carousel single-card-track"
+            id="videoCarousel"
+          ></div>
+
+          <button
+            class="carousel-btn next-btn"
+            id="nextBtn"
+            aria-label="Next Video"
+          >
+            &#10095;
+          </button>
+        </div>
+
+        <!-- Middle Slot -->
+        <div class="media-card">
+          <a
+            href="stories/storyCategories.html"
+            style="text-decoration: none; color: inherit"
+          >
+            <h3>Heartfelt Inspiring Stories</h3>
+            <img
+              src="Images/phoenixDiaries.png"
+              alt="Phoenix Diaries Stories"
+              class="grid-image"
+            />
+          </a>
+          <p class="media-caption">
+            Exploring the personal entries, emotional resilience, and mindset
+            shifts that form the foundation of navigating recovery and growth.
+          </p>
+        </div>
+
+        <!-- Right Slot -->
+        <div class="media-card">
+          <a
+            href="../teaser/innovation.html"
+            style="text-decoration: none; color: inherit"
+          >
+            <h3>Purposeful Innovation</h3>
+            <div
+              style="
+                font-size: 0.85rem;
+                font-weight: 700;
+                color: #d4af37;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+                margin-bottom: 8px;
+              "
+            >
+              Patent Pending • U.S. App. No. 63/993,997
+            </div>
+            <img
+              src="Images/ProductTeaserPhoto.jpg"
+              alt="Bioadhesive Matrix Development - U.S. Patent Application No. 63/993,997"
+              class="grid-image"
+            />
+          </a>
+          <p class="media-caption">
+            Pioneering specialized targeted delivery applications and
+            bioadhesive matrices designed to protect and support tissue recovery
+            protocols.
+            <patent-pending
+              >U.S. Provisional Patent App. No. 63/993,997</patent-pending
+            >.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div id="reusable-footer" data-depth="0"></div>
+
+    <!-- Footer Section -->
+    <script src="footer.js"></script>
+
+    <!--kofi widget-->
+    <script src="kofi-widget.js"></script>
+
+    <!-- carousel link -->
+    <script src="carousel.js?v=1.0"></script>
+    <script src="kofi-widget.js?v=1.0"></script>
+  </body>
+</html>
